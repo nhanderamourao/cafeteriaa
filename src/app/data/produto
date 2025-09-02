@@ -1,0 +1,22 @@
+import {title} from "process";
+
+export const produto= [
+    {
+        title: "pão de queijo",
+        description: "Massa branca, recheio de ninho com pedaços de morango",
+        price: "R$ 10,00",
+        image: "paodequeijo.jpg",   
+    },
+{
+    title: "mocha",
+        description: "Massa branca, recheio de ninho com pedaços de morango",
+        price: "R$ 10,00",
+        image: "a_small_cup_coffe.jpg",
+},
+{
+    title: "capuccino",
+        description: "Massa branca, recheio de ninho com pedaços de morango",
+        price: "R$ 10,00",
+        image: "capuccino.png",
+},      
+]
